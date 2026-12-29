@@ -69,8 +69,7 @@ def main():
         "gate": lambda: pipeline.gate(prof, redo=a.all),
         "score": lambda: pipeline.score_all(prof, a.redo),
         "learn": lambda: print(learn.retrain(prof, force=True, log=print) or "not enough swipes yet: " + str(learn.learn_status(prof))),
-        "vocab": lambda: print("
-".join(f"{t['jobs_seen']:4d}  {t['term']}" for t in learn.propose(prof))),
+        "vocab": lambda: print("\n".join(f"{t['jobs_seen']:4d}  {t['term']}" for t in learn.propose(prof))),
         "generate": lambda: generate_now(prof, a.key),
         "mail": lambda: print(mail.sync(prof, gmail.make_fetch(prof), log=print)),
         "backtest": lambda: pipeline.backtest(prof, save=a.fit),

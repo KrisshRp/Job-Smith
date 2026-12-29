@@ -94,7 +94,6 @@ Tracked in [GitHub Issues](https://github.com/KrisshRp/Job-Smith/issues).
 
 **Bugs**
 
-- `scripts/jobs.py` has a syntax error (line 72), so **none of the command-line commands run**. The web UI is not affected.
 - The Applications banner gets its grammar backwards: "2 reply needs" and "1 replys need".
 - A company name can be read as a skill: a posting from a company called "Juniper" reports "Network Engineering" as a requirement.
 
