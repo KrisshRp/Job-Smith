@@ -1,0 +1,81 @@
+{
+  "titles": [
+    "Backend Developer",
+    "Software Engineer"
+  ],
+  "locations": [
+    "India",
+    "Bengaluru",
+    "Bangalore"
+  ],
+  "title_exclude": [
+    "intern",
+    "trainee",
+    "fresher",
+    "sales",
+    "director",
+    "vp ",
+    "head of",
+    "recruiter",
+    "marketing",
+    "senior staff",
+    "principal",
+    "architect",
+    "qa ",
+    "tester",
+    "test engineer",
+    "sdet",
+    "devops",
+    "sre",
+    "site reliability",
+    "data scientist",
+    "embedded",
+    "network",
+    "security engineer",
+    "staff software",
+    "staff engineer",
+    "sr staff",
+    "engineering manager",
+    "hvac",
+    "construction",
+    "epc",
+    "civil",
+    "cleanroom",
+    "mechanical",
+    "electrical"
+  ],
+  "years_tolerance": 1,
+  "sites": [
+    "indeed",
+    "naukri",
+    "linkedin",
+    "glassdoor"
+  ],
+  "results_per_query": 12,
+  "hours_old": 336,
+  "ats_watchlist": {
+    "greenhouse": [
+      "databricks",
+      "gitlab",
+      "mongodb",
+      "twilio",
+      "coinbase"
+    ],
+    "lever": [
+      "meesho",
+      "paytm"
+    ],
+    "ashby": [
+      "openai"
+    ]
+  },
+  "job_scout_db": null,
+  "title_include": [
+    "Backend",
+    "Back End",
+    "Software Engineer",
+    "Software Developer",
+    "Developer"
+  ],
+  "min_band_floor": null
+}

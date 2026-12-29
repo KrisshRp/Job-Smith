@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+spike/out/
+google_credentials.json
+google_token.json
+# personal data: keep only the template profile in version control
+profiles/*
+!profiles/_template/
+spike/.venv-kw/

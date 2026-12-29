@@ -1,0 +1,909 @@
+{
+ "_comment": "Canonical skill -> aliases matched in posting text (case-insensitive, whole word). _nomatch_name: canonical names too common as words to match on their own. _implies: owning the key skill implies owning the listed ones (profile side only). Users can extend with profiles/<user>/vocab.json (same shape).",
+ "_nomatch_name": [
+  "Go",
+  "Spring Boot",
+  "Technical Documentation",
+  "Test Automation"
+ ],
+ "_implies": {
+  "Express": [
+   "Node.js"
+  ],
+  "NestJS": [
+   "Node.js",
+   "TypeScript"
+  ],
+  "Node.js": [
+   "JavaScript"
+  ],
+  "React": [
+   "JavaScript"
+  ],
+  "Next.js": [
+   "React",
+   "JavaScript"
+  ],
+  "Vue": [
+   "JavaScript"
+  ],
+  "Angular": [
+   "TypeScript",
+   "JavaScript"
+  ],
+  "TypeScript": [
+   "JavaScript"
+  ],
+  "FastAPI": [
+   "Python"
+  ],
+  "Django": [
+   "Python"
+  ],
+  "Flask": [
+   "Python"
+  ],
+  "PostgreSQL": [
+   "SQL"
+  ],
+  "MySQL": [
+   "SQL"
+  ],
+  "MSSQL": [
+   "SQL"
+  ],
+  "SQLite": [
+   "SQL"
+  ],
+  "Oracle DB": [
+   "SQL"
+  ],
+  "LLM": [
+   "Generative AI"
+  ],
+  "Generative AI": [
+   "LLM"
+  ],
+  "LangGraph": [
+   "LangChain"
+  ],
+  "Pinecone": [
+   "Vector DB"
+  ],
+  "Milvus": [
+   "Vector DB"
+  ],
+  "FAISS": [
+   "Vector DB"
+  ],
+  "Chroma": [
+   "Vector DB"
+  ],
+  "Qdrant": [
+   "Vector DB"
+  ],
+  "pgvector": [
+   "Vector DB"
+  ],
+  "Weaviate": [
+   "Vector DB"
+  ]
+ },
+ "Python": [
+  "python3"
+ ],
+ "JavaScript": [
+  "js",
+  "es6",
+  "ecmascript"
+ ],
+ "TypeScript": [
+  "ts"
+ ],
+ "Java": [
+  "java 8",
+  "java 11",
+  "java 17",
+  "core java",
+  "j2ee"
+ ],
+ "Go": [
+  "golang"
+ ],
+ "Rust": [],
+ "C#": [
+  "c sharp"
+ ],
+ "C++": [
+  "cpp"
+ ],
+ ".NET": [
+  "dotnet",
+  ".net core",
+  "asp.net",
+  "asp.net core",
+  "net core"
+ ],
+ "PHP": [],
+ "Ruby": [
+  "ruby on rails",
+  "rails"
+ ],
+ "Kotlin": [],
+ "Swift": [],
+ "Scala": [],
+ "Perl": [],
+ "Bash": [
+  "shell scripting",
+  "shell script"
+ ],
+ "Node.js": [
+  "nodejs",
+  "node js"
+ ],
+ "Express": [
+  "express.js",
+  "expressjs"
+ ],
+ "NestJS": [
+  "nest.js"
+ ],
+ "React": [
+  "react.js",
+  "reactjs"
+ ],
+ "Next.js": [
+  "nextjs"
+ ],
+ "Vue": [
+  "vue.js",
+  "vuejs"
+ ],
+ "Angular": [
+  "angularjs"
+ ],
+ "Redux": [],
+ "React Native": [],
+ "Flutter": [],
+ "Svelte": [],
+ "jQuery": [],
+ "HTML": [
+  "html5"
+ ],
+ "CSS": [
+  "css3",
+  "scss",
+  "sass"
+ ],
+ "Tailwind": [
+  "tailwind css",
+  "tailwindcss"
+ ],
+ "Bootstrap": [],
+ "Webpack": [],
+ "Vite": [],
+ "Django": [
+  "django rest framework",
+  "drf"
+ ],
+ "Flask": [],
+ "FastAPI": [],
+ "Spring Boot": [
+  "spring",
+  "springboot",
+  "spring framework",
+  "spring mvc"
+ ],
+ "Hibernate": [],
+ "Laravel": [],
+ "WordPress": [],
+ "Shopify": [],
+ "WooCommerce": [],
+ "Odoo": [],
+ "Fastify": [],
+ "Mongoose": [],
+ "Prisma": [],
+ "Sequelize": [],
+ "SQLAlchemy": [],
+ "SQL": [
+  "t-sql",
+  "pl/sql",
+  "plsql"
+ ],
+ "PostgreSQL": [
+  "postgres",
+  "pgsql",
+  "psql"
+ ],
+ "MySQL": [
+  "mariadb"
+ ],
+ "MSSQL": [
+  "sql server",
+  "ms sql",
+  "mssql server"
+ ],
+ "SQLite": [],
+ "Oracle DB": [
+  "oracle database",
+  "oracle db"
+ ],
+ "MongoDB": [
+  "mongo",
+  "nosql"
+ ],
+ "Redis": [],
+ "Elasticsearch": [
+  "elastic search",
+  "opensearch"
+ ],
+ "Cassandra": [],
+ "DynamoDB": [],
+ "Cosmos DB": [
+  "cosmosdb",
+  "azure cosmos db"
+ ],
+ "Snowflake": [],
+ "Neo4j": [],
+ "Kafka": [
+  "apache kafka"
+ ],
+ "RabbitMQ": [],
+ "Celery": [],
+ "GraphQL": [],
+ "REST API": [
+  "restful",
+  "rest apis",
+  "restful apis",
+  "rest api development",
+  "rest/openapi",
+  "web services",
+  "api development"
+ ],
+ "gRPC": [],
+ "SOAP": [],
+ "WebSockets": [
+  "websocket",
+  "socket.io"
+ ],
+ "OAuth": [
+  "oauth2",
+  "oauth 2.0",
+  "sso",
+  "saml"
+ ],
+ "JWT": [],
+ "OpenAPI": [
+  "swagger"
+ ],
+ "Microservices": [
+  "microservice",
+  "micro-services",
+  "microservices architecture"
+ ],
+ "System Design": [
+  "system architecture",
+  "architecture design",
+  "scalable systems",
+  "distributed systems"
+ ],
+ "Data Structures": [
+  "dsa",
+  "algorithms",
+  "data structures and algorithms"
+ ],
+ "Docker": [
+  "containers",
+  "containerization",
+  "docker compose"
+ ],
+ "Kubernetes": [
+  "k8s",
+  "gke",
+  "eks",
+  "aks",
+  "helm"
+ ],
+ "Terraform": [
+  "infrastructure as code",
+  "iac"
+ ],
+ "Ansible": [],
+ "Jenkins": [],
+ "CI/CD": [
+  "cicd",
+  "ci cd",
+  "ci/cd pipelines",
+  "github actions",
+  "gitlab ci",
+  "azure devops",
+  "bitbucket pipelines"
+ ],
+ "Git": [
+  "github",
+  "gitlab",
+  "bitbucket",
+  "version control"
+ ],
+ "Linux": [
+  "unix",
+  "ubuntu"
+ ],
+ "Nginx": [
+  "apache"
+ ],
+ "AWS": [
+  "amazon web services",
+  "ec2",
+  "s3",
+  "ecs",
+  "aws cdk",
+  "cloudformation"
+ ],
+ "AWS Lambda": [
+  "lambda",
+  "serverless"
+ ],
+ "Azure": [
+  "microsoft azure",
+  "azure functions",
+  "azure api management",
+  "apim"
+ ],
+ "GCP": [
+  "google cloud",
+  "google cloud platform",
+  "bigquery"
+ ],
+ "Azure OpenAI": [
+  "azure open ai"
+ ],
+ "Azure AI Search": [
+  "azure cognitive search"
+ ],
+ "Prometheus": [],
+ "Grafana": [],
+ "Splunk": [],
+ "Nagios": [],
+ "ServiceNow": [],
+ "Datadog": [],
+ "Agile": [
+  "scrum",
+  "kanban",
+  "sprint planning"
+ ],
+ "Jira": [
+  "confluence"
+ ],
+ "Pandas": [],
+ "NumPy": [],
+ "SciPy": [],
+ "scikit-learn": [
+  "sklearn",
+  "scikit learn"
+ ],
+ "TensorFlow": [],
+ "PyTorch": [],
+ "Keras": [],
+ "Machine Learning": [
+  "ml",
+  "supervised learning",
+  "model training"
+ ],
+ "Deep Learning": [
+  "neural networks",
+  "cnn",
+  "rnn",
+  "lstm"
+ ],
+ "NLP": [
+  "natural language processing",
+  "text mining"
+ ],
+ "Computer Vision": [
+  "opencv",
+  "image processing"
+ ],
+ "MLOps": [
+  "llmops",
+  "model deployment",
+  "mlflow"
+ ],
+ "Spark": [
+  "pyspark",
+  "apache spark"
+ ],
+ "Databricks": [],
+ "Airflow": [
+  "apache airflow"
+ ],
+ "Hadoop": [],
+ "ETL": [
+  "data pipelines",
+  "data pipeline",
+  "data engineering"
+ ],
+ "Data Modeling": [
+  "data modelling",
+  "schema design"
+ ],
+ "Tableau": [],
+ "Power BI": [
+  "powerbi"
+ ],
+ "Excel": [
+  "advanced excel"
+ ],
+ "LLM": [
+  "llms",
+  "large language model",
+  "large language models",
+  "llm integration",
+  "language models"
+ ],
+ "Generative AI": [
+  "genai",
+  "gen ai",
+  "gen-ai",
+  "generative ai",
+  "gen ai/llm"
+ ],
+ "RAG": [
+  "retrieval augmented generation",
+  "retrieval-augmented generation",
+  "rag pipelines",
+  "rag systems"
+ ],
+ "LangChain": [
+  "lang chain"
+ ],
+ "LangGraph": [
+  "lang graph"
+ ],
+ "LlamaIndex": [
+  "llama index",
+  "llama-index"
+ ],
+ "CrewAI": [
+  "crew ai"
+ ],
+ "AutoGen": [
+  "autogen"
+ ],
+ "Agentic AI": [
+  "ai agents",
+  "agentic",
+  "multi-agent",
+  "multi agent",
+  "agent frameworks",
+  "agentic workflows",
+  "autonomous agents"
+ ],
+ "Prompt Engineering": [
+  "prompt design",
+  "prompting",
+  "prompt engineer"
+ ],
+ "OpenAI": [
+  "gpt",
+  "chatgpt",
+  "gpt-4",
+  "openai api"
+ ],
+ "Anthropic": [
+  "claude"
+ ],
+ "Gemini": [
+  "google gemini"
+ ],
+ "Ollama": [],
+ "Hugging Face": [
+  "huggingface",
+  "transformers"
+ ],
+ "Embeddings": [
+  "embedding",
+  "sentence transformers",
+  "semantic search"
+ ],
+ "Vector DB": [
+  "vector database",
+  "vector databases",
+  "vector dbs",
+  "vector store",
+  "vector stores"
+ ],
+ "Pinecone": [],
+ "Milvus": [],
+ "FAISS": [],
+ "Chroma": [
+  "chromadb"
+ ],
+ "Qdrant": [],
+ "pgvector": [],
+ "Weaviate": [],
+ "MCP": [
+  "model context protocol",
+  "mcp servers"
+ ],
+ "LLM Evaluation": [
+  "llm evals",
+  "model evaluation",
+  "llm benchmarking"
+ ],
+ "Selenium": [],
+ "Playwright": [],
+ "Puppeteer": [],
+ "BeautifulSoup": [
+  "beautiful soup",
+  "bs4"
+ ],
+ "Scrapy": [],
+ "Web Scraping": [
+  "scraping",
+  "web crawling",
+  "crawler",
+  "crawlers",
+  "data extraction"
+ ],
+ "Automation": [
+  "workflow automation",
+  "process automation",
+  "task automation"
+ ],
+ "n8n": [],
+ "Zapier": [],
+ "RPA": [
+  "uipath",
+  "automation anywhere",
+  "blue prism"
+ ],
+ "Power Platform": [
+  "power automate",
+  "power apps",
+  "copilot studio",
+  "logic apps"
+ ],
+ "Postman": [],
+ "Blockchain": [
+  "solidity",
+  "web3",
+  "smart contracts",
+  "smart contract"
+ ],
+ "Salesforce": [
+  "apex"
+ ],
+ "SAP": [],
+ "Genesys": [],
+ "ArcGIS": [
+  "gis",
+  "arcgis"
+ ],
+ "Project Management": [
+  "project manager",
+  "program management",
+  "delivery management",
+  "project planning",
+  "pmp"
+ ],
+ "Stakeholder Management": [
+  "stakeholder communication",
+  "stakeholder coordination",
+  "client management"
+ ],
+ "Team Leadership": [
+  "team lead",
+  "mentoring",
+  "people management",
+  "team management",
+  "leading teams"
+ ],
+ "Budgeting": [
+  "budget management",
+  "cost control"
+ ],
+ "Risk Management": [
+  "risk mitigation"
+ ],
+ "Technical Documentation": [],
+ "Test Automation": [
+  "unit testing",
+  "test automation",
+  "qa automation",
+  "pytest",
+  "jest",
+  "cypress",
+  "appium",
+  "robot framework",
+  "junit"
+ ],
+ "_generic": [
+  "Agile",
+  "Jira",
+  "Team Leadership",
+  "Project Management",
+  "Stakeholder Management",
+  "Budgeting",
+  "Risk Management",
+  "Automation",
+  "Linux",
+  "Git",
+  "Excel",
+  "System Design",
+  "Data Structures",
+  "Technical Documentation",
+  "Microservices"
+ ],
+ "_related": [
+  [
+   "Playwright",
+   "Selenium",
+   "Puppeteer",
+   "Cypress"
+  ],
+  [
+   "Scrapy",
+   "BeautifulSoup",
+   "Web Scraping"
+  ],
+  [
+   "Angular",
+   "React",
+   "Vue",
+   "Svelte",
+   "Next.js"
+  ],
+  [
+   "Kubernetes",
+   "Docker"
+  ],
+  [
+   "Terraform",
+   "Ansible",
+   "CI/CD"
+  ],
+  [
+   "AWS",
+   "Azure",
+   "GCP"
+  ],
+  [
+   "AWS Lambda",
+   "Azure",
+   "Docker"
+  ],
+  [
+   "Kafka",
+   "RabbitMQ",
+   "Celery"
+  ],
+  [
+   "PostgreSQL",
+   "MySQL",
+   "MSSQL",
+   "Oracle DB",
+   "SQLite",
+   "SQL"
+  ],
+  [
+   "LangChain",
+   "LangGraph",
+   "LlamaIndex",
+   "CrewAI",
+   "AutoGen",
+   "Agentic AI"
+  ],
+  [
+   "OpenAI",
+   "Anthropic",
+   "Gemini",
+   "Ollama",
+   "Hugging Face",
+   "LLM",
+   "Generative AI"
+  ],
+  [
+   "Vector DB",
+   "Pinecone",
+   "FAISS",
+   "Chroma",
+   "Qdrant",
+   "Weaviate",
+   "Milvus",
+   "pgvector"
+  ],
+  [
+   "Django",
+   "Flask",
+   "FastAPI"
+  ],
+  [
+   "Express",
+   "NestJS",
+   "Fastify"
+  ],
+  [
+   "REST API",
+   "GraphQL",
+   "gRPC",
+   "SOAP"
+  ],
+  [
+   "Pandas",
+   "NumPy",
+   "SciPy",
+   "scikit-learn"
+  ],
+  [
+   "TensorFlow",
+   "PyTorch",
+   "Keras"
+  ],
+  [
+   "Prometheus",
+   "Grafana",
+   "Datadog",
+   "Splunk",
+   "Nagios"
+  ],
+  [
+   "Tableau",
+   "Power BI"
+  ]
+ ],
+ "PLC": [
+  "plcs",
+  "ladder logic"
+ ],
+ "SCADA": [
+  "hmi",
+  "dcs",
+  "ignition"
+ ],
+ "OPC UA": [
+  "opc-ua",
+  "opc ua",
+  "modbus",
+  "profibus"
+ ],
+ "MQTT": [
+  "iiot",
+  "iot"
+ ],
+ "Embedded Systems": [
+  "embedded c",
+  "firmware",
+  "rtos",
+  "microcontroller",
+  "microcontrollers",
+  "pcb",
+  "vhdl",
+  "verilog",
+  "fpga",
+  "autosar"
+ ],
+ "Network Engineering": [
+  "bgp",
+  "mpls",
+  "evpn",
+  "vxlan",
+  "ospf",
+  "cisco",
+  "juniper",
+  "routing and switching",
+  "tcp/ip"
+ ],
+ "SAP BO": [
+  "businessobjects",
+  "business objects",
+  "webi",
+  "web intelligence"
+ ],
+ "ERP": [
+  "oracle erp",
+  "netsuite",
+  "oracle fusion",
+  "dynamics 365",
+  "workday"
+ ],
+ "Informatica": [
+  "talend",
+  "ssis",
+  "datastage"
+ ],
+ "Android": [
+  "android sdk",
+  "jetpack compose"
+ ],
+ "iOS": [
+  "swiftui",
+  "objective-c",
+  "xcode"
+ ],
+ "Java EE": [
+  "spring mvc",
+  "struts",
+  "jsp",
+  "servlets",
+  "jsf",
+  "maven",
+  "gradle",
+  "ejb"
+ ],
+ ".NET Stack": [
+  "entity framework",
+  "razor pages",
+  "ado.net",
+  "wcf",
+  "blazor",
+  "linq",
+  "vb.net"
+ ],
+ "Mainframe": [
+  "cobol",
+  "jcl",
+  "cics",
+  "db2",
+  "as400"
+ ],
+ "Unibasic": [
+  "pickbasic",
+  "multi-value"
+ ],
+ "AutoCAD": [
+  "solidworks",
+  "catia",
+  "revit",
+  "bim"
+ ],
+ "Construction": [
+  "epc",
+  "hvac",
+  "civil engineering",
+  "boq",
+  "cleanroom",
+  "mechanical engineering",
+  "piping",
+  "site execution"
+ ],
+ "Security Engineering": [
+  "sast",
+  "dast",
+  "penetration testing",
+  "vulnerability",
+  "siem",
+  "soc analyst",
+  "cybersecurity",
+  "devsecops"
+ ],
+ "DevOps Engineering": [
+  "sre",
+  "site reliability",
+  "reliability engineering",
+  "incident management",
+  "on-call",
+  "observability"
+ ],
+ "Data Science": [
+  "statistics",
+  "statistical modeling",
+  "a/b testing",
+  "forecasting",
+  "regression"
+ ],
+ "Salesforce Dev": [
+  "lightning",
+  "visualforce",
+  "soql"
+ ],
+ "Game Development": [
+  "unity",
+  "unreal engine"
+ ],
+ "Hardware Testing": [
+  "hardware validation",
+  "test benches",
+  "oscilloscope"
+ ]
+}

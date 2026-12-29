@@ -1,0 +1,19 @@
+{
+  "name": "",
+  "title": "Your current or target job title",
+  "location": "City, Country",
+  "contact": {"email": "", "phone": ""},
+  "links": [{"platform": "LinkedIn", "url": "https://www.linkedin.com/in/you/"}],
+  "start_date": "YYYY-MM",
+  "summary": "One or two lines about what you do.",
+  "domains": ["Backend & API"],
+  "skills": [
+    {"name": "Python", "group": "Languages", "level": 4},
+    {"name": "SQL", "group": "Databases", "level": 4}
+  ],
+  "experience": [{"org": "", "title": "", "period": "2022 - Present", "tags": [], "bullets": []}],
+  "projects": [{"name": "", "tech_stack": [], "bullets": []}],
+  "education": [{"degree": "", "school": "", "years": ""}],
+  "roles_held": ["Software Engineer"],
+  "extra_details": "Anything else worth knowing: certifications, languages, awards, notice period, preferences."
+}
